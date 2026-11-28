@@ -20,6 +20,7 @@ This repository contains small JavaScript exercises organized by problem-solving
 ### Two Pointer
 
 - `Palindrome.js` - checks matching values from both ends of a string or array.
+- `ReverseVowelsonly.js` - reverses the vowels in a string while keeping other characters in place.
 - `Rem_Dup_SortedArr.js` - removes duplicates from a sorted array in place and returns its unique-element count.
 - `ReverseArray_StringInPlace.js` - reverses an array in place.
 - `Two_Sum(Sorted_Array).js` - finds a target sum in a sorted array, including a helper for unique value pairs.
